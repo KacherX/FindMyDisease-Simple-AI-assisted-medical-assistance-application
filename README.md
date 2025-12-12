@@ -1,0 +1,2 @@
+# FindMyDisease-Simple-AI-assisted-medical-assistance-application
+FindMyDisease is a user-friendly application that provides AI-assisted medical guidance based on basic user inputs such as symptoms, age, and sex. The goal of the project is to offer a quick, initial overview of possible conditions and health recommendations not a medical diagnosis, but a helpful starting point for understanding potential issues.
